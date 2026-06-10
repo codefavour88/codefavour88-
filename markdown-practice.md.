@@ -1,0 +1,51 @@
+## Exercise 1_Headings
+
+## My Learning Goals
+## This Semester
+
+## Exercise 2_Text Formatting
+This is a sentence with a **bold** word ,an *italic* word,and an 'inline code' snipet.
+
+## Exercise 3_Links
+[My Github Profile](https://github.com/codefavour88)
+[MDN Web Docs](https://developer.mozilla,org)
+
+##Exercise 4_Lists:
+**Things I want to learn**
+Full_stack web development
+command line and automation
+writting clean,documented code
+**Steps to make a commit in Git**
+1.Stage changes with 'git add'.
+2.Commit with 'git commit-m "message"'
+3.Push with 'git push'
+
+## Exercise5_table:
+|Tool        |  Purpose           | Link                              |                                 
+|-------------------------------------------------------------------- |
+| VS code    | Code editor        |[code.visualstudio.com](https://code.visualstudio.com) |
+| Git        | Version control    |[git-scm.com](https://git-scm.com)  |
+## Exercise 6_Task list:
+[x] Learn what Markdown is
+[x] Complete headings exercise
+[] Finish all 8 exercises
+[] Share my markdown-practice.md
+
+## Exercise 7_Code block:
+'''python
+def greet(name):
+return f"Hello,{name}!"
+print(greet("Markdown learner"))
+
+Exercise 8_Blockquote:
+"The best time to plant trees was 20 years ago.The second best time is now."_Chinese proverb
+
+Bonus_About Me:
+Hi! I'm a developer learning **Markdown**.(bold)
+I enjoy *coding* and 'inline code'(italic+code)
+
+ My goals:
+ .Finish this bonus section
+ .Build a project with what I learn
+
+
